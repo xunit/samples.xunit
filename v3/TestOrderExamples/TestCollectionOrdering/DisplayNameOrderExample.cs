@@ -9,7 +9,7 @@ public class DisplayNameOrderExample
     [CollectionDefinition("Xyz Test Collection")]
     public class Collection1 { }
 
-    [Collection("Xzy Test Collection")]
+    [Collection("Xyz Test Collection")]
     public class TestsInCollection1
     {
         public static bool Collection1Run;
